@@ -1,0 +1,4 @@
+return
+    isUnitInZone(UNIT_PLAYER, ZONE_RADAR_RANGE) and
+    isFlagOn(FLAG_PLAYER_IN_RADAR_SIGHT) and
+    getAltitudeMSL(UNIT_PLAYER) <= ALTITUDE_RADAR_SIGHT

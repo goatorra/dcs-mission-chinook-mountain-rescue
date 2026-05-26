@@ -1,0 +1,1 @@
+return isFlagOn(FLAG_ANGEL_EMBARKING)

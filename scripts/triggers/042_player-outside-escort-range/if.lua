@@ -1,0 +1,3 @@
+return
+    getFlag(FLAG_PLAYER_UNDER_ESCORT) == 2 and
+    isUnitOutsideMovingZone(UNIT_PLAYER, UNIT_ESCORT, DISTANCE_ESCORT_RANGE)

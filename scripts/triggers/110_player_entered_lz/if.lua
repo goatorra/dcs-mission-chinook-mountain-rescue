@@ -1,0 +1,1 @@
+return isUnitInZone(UNIT_PLAYER, ZONE_LANDING_ZONE)

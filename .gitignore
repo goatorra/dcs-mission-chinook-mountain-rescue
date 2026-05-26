@@ -1,0 +1,9 @@
+# IntelliJ based IDEs
+.idea
+
+# Visual Studio Code based IDEs
+.vscode
+
+.mizflow/
+dist/
+debugger.lua

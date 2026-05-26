@@ -1,0 +1,84 @@
+{
+  "type": "excalidrawlib",
+  "version": 2,
+  "source": "https://marketplace.visualstudio.com/items?itemName=pomdtr.excalidraw-editor",
+  "libraryItems": [
+    {
+      "id": "pklrWJkgHR1tJgQwuJ099",
+      "status": "unpublished",
+      "elements": [
+        {
+          "id": "rtHekqi1s3qtHUp-lDP1p",
+          "type": "rectangle",
+          "x": 31.66668701171875,
+          "y": 43.333343505859375,
+          "width": 631.3334350585938,
+          "height": 190,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 0,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "b0B",
+          "roundness": null,
+          "seed": 646224114,
+          "version": 407,
+          "versionNonce": 1618672366,
+          "isDeleted": false,
+          "boundElements": [
+            {
+              "type": "text",
+              "id": "GwTOiXUdB6aSukKWVMWR6"
+            }
+          ],
+          "updated": 1768866419597,
+          "link": null,
+          "locked": false
+        },
+        {
+          "id": "GwTOiXUdB6aSukKWVMWR6",
+          "type": "text",
+          "x": 36.66668701171875,
+          "y": 48.333343505859375,
+          "width": 615.9991455078125,
+          "height": 180,
+          "angle": 0,
+          "strokeColor": "#1e1e1e",
+          "backgroundColor": "transparent",
+          "fillStyle": "solid",
+          "strokeWidth": 2,
+          "strokeStyle": "solid",
+          "roughness": 0,
+          "opacity": 100,
+          "groupIds": [],
+          "frameId": null,
+          "index": "b0C",
+          "roundness": null,
+          "seed": 1642041330,
+          "version": 1092,
+          "versionNonce": 451775278,
+          "isDeleted": false,
+          "boundElements": [],
+          "updated": 1768866472372,
+          "link": null,
+          "locked": false,
+          "text": "                            FLIGHT PLAN                           \n----------------------------------------------------------------------\n WP  | DESCRIPTION      | ELEV    | REMARKS                         \n-----|------------------|---------|-----------------------------------\n 0   | SP               | 2430    | FARP Bravo      \n 1   | TP1              | 5000    |  \n 2   | Fence in         | 8600    | SEAD strike executed on outpost   \n 3   | TP2              | 7600    | SAM WEZ threshold, fly below 6500 \n 4   | Search area      | 6400    | Contact Angel    ",
+          "fontSize": 16,
+          "fontFamily": 8,
+          "textAlign": "left",
+          "verticalAlign": "middle",
+          "containerId": "rtHekqi1s3qtHUp-lDP1p",
+          "originalText": "                            FLIGHT PLAN                           \n----------------------------------------------------------------------\n WP  | DESCRIPTION      | ELEV    | REMARKS                         \n-----|------------------|---------|-----------------------------------\n 0   | SP               | 2430    | FARP Bravo      \n 1   | TP1              | 5000    |  \n 2   | Fence in         | 8600    | SEAD strike executed on outpost        \n 3   | TP2              | 7600    | SAM WEZ threshold, fly below 6500  \n 4   | Search area      | 6400    | Contact Angel    ",
+          "autoResize": true,
+          "lineHeight": 1.25
+        }
+      ],
+      "created": 1768866500466
+    }
+  ]
+}

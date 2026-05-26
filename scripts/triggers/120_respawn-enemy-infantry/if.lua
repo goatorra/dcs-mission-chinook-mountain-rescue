@@ -1,0 +1,8 @@
+return some({
+    GROUP_LZ_INFANTRY_1,
+    GROUP_LZ_INFANTRY_2,
+    GROUP_LZ_INFANTRY_3,
+    GROUP_LZ_INFANTRY_4
+}, isGroupDead)
+
+

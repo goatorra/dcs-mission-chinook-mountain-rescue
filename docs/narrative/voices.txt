@@ -1,0 +1,21 @@
+Web
+---
+https://aistudio.google.com/generate-speech?model=gemini-2.5-flash-preview-tts
+
+Modelo IA
+----------
+Gemini 2.5 Flash Preview TTS
+
+Voz
+---
+Charon
+
+Prompt para tono de voz
+------------------------
+Tono firme y autoritario, estilo militar.
+Ritmo rápido, como transmisión por radio táctica.
+Diccionario claro y preciso.
+Actitud profesional y segura, sin emoción innecesaria.
+Estilo briefing de misión.
+Órdenes claras.
+Acento de España

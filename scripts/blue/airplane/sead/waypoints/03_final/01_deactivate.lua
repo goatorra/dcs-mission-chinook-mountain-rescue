@@ -1,0 +1,1 @@
+deactivateGroup(GROUP_SEAD)

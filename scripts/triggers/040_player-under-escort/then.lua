@@ -1,0 +1,2 @@
+resumeRoute(GROUP_ESCORT)
+setFlag(FLAG_PLAYER_UNDER_ESCORT, 2)

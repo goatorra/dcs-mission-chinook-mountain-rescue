@@ -1,0 +1,221 @@
+1. FARP BRAVO - MAÑANA - NIEBLA LIGERA
+
+El JUGADOR está en el asiento del piloto de un CH-47 Chinook, estacionado en una plataforma de un FARP con los motores
+apagados.
+En el asiento del copiloto, FILO, un aviador experimentado y amigo cercano del JUGADOR, realiza las comprobaciones 
+iniciales.
+En la plataforma adyacente, MARTILLO, un AH-64D Apache que escoltará al JUGADOR en esta misión, inicia el arranque de 
+motores.
+
+SUPER:
+
+(Logo del escuadrón)
+7 DE ABRIL DE 2016
+09:30 HORA LOCAL
+N 42 47' 36" E 42 42' 48"
+
+                                INSTRUCCIONES
+                Inicie el arranque de motores.
+                Los detalles de la misión están en su piernógrafo.
+
+                Cuando esté listo, pulse BARRA ESPACIADORA para contactar con MARTILLO.
+
+Una vez que el jugador haya arrancado el helicóptero y esté listo para despegar...
+
+Si MARTILLO no está sintonizado...
+
+                                INSTRUCCIONES
+                (!) Comunicaciones incorrectas
+
+Si MARTILLO está sintonizado...
+
+                                JUGADOR (por radio VHF)
+                Jugador: MARTILLO, HALCÓN, comprobación de radio.
+
+                                MARTILLO
+                Martillo: HALCÓN, MARTILLO, 5 de 5.
+
+                                INSTRUCCIONES:
+                Cambie a CENTINELA en UHF y pulse BARRA ESPACIADORA para solicitar autorización de despegue.
+
+Si CENTINELA no está sintonizado...
+
+                                INSTRUCCIONES:
+                (!) Comunicaciones incorrectas
+
+Si CENTINELA está sintonizado...
+
+                                JUGADOR (por radio UHF)
+                Jugador: CENTINELA, HALCÓN, listo para despegar.
+
+                                CENTINELA
+                Centinela: HALCÓN, aquí CENTINELA, autorizado para despegar. Reúnase con MARTILLO y continúe la ruta según lo planificado.
+
+                Centinela: Nuestros muchachos necesitan ayuda, así muévanse rápido y permanezcan atentos, ese sector es peligroso. Buena suerte.
+
+El JUGADOR despega del FARP.
+
+                                JUGADOR
+                Jugador: CENTINELA, HALCÓN despegando.
+
+                                MARTILLO
+                Martillo: HALCÓN, aquí MARTILLO, tengo visual, moviéndome a posición de escolta.
+
+
+
+2. EN RUTA - VOLANDO BAJO ENTRE MONTAÑAS
+
+Si el JUGADOR se aleja de MARTILLO...
+
+                                MARTILLO
+                Martillo: HALCÓN, MARTILLO, ¡Está demasiado lejos! Manténgase en rango.
+
+Si el JUGADOR se acerca de nuevo a MARTILLO...
+
+                                MARTILLO
+                Martillo: HALCÓN, MARTILLO, continuando la ruta.
+
+El JUGADOR se acerca al espacio aéreo enemigo. A lo lejos, una columna de humo marca el punto donde FURIA ha atacado el
+primer emplazamiento SAM enemigo.
+
+                                INSTRUCCIONES
+                Sintonice FURIA y pulse BARRA ESPACIADORA para establecer contacto
+
+                                JUGADOR
+                Jugador: FURIA, HALCÓN. Entrando en espacio aéreo enemigo. Informe de situación.
+
+Si FURIA no está sintonizado...
+
+                                INSTRUCCIONES:
+                (!) Comunicaciones incorrectas
+
+Si FURIA está sintonizado...
+
+                                FURIA
+                Furia: HALCÓN, FURIA, primer emplazamiento SAM suprimido. Corredor abierto, proceda con precaución, posibles amenazas restantes.
+
+                                JUGADOR
+                Jugador: Recibido, FURIA, avanzando según lo planificado.
+
+
+
+3. ENTRANDO EN ESPACIO AÉREO ENEMIGO - VOLANDO SOBRE LA CRESTA DE LA MONTAÑA
+
+Los restos del emplazamiento SAM quedan bajo el JUGADOR. MARTILLO se adelanta y abre fuego contra infantería dispersa.
+FURIA pasa muy cerca del JUGADOR dirigiéndose directamente al pie de la siguiente montaña.
+
+                                FURIA
+                Furia: HALCÓN, FURIA, enfrentando SA-8, al norte de su posición.
+
+FURIA golpea otro emplazamiento SAM cercano, eliminando la amenaza inmediata. Después, FURIA rompe a la derecha y asciende entre las nubes.
+
+
+
+4. CINTURÓN SAM - VOLANDO BAJO POR EL VALLE
+
+El JUGADOR y MARTILLO se adentran más en el cinturón SAM, manteniéndose bajos por el valle para evitar la detección de otros
+emplazamientos SAM.
+
+Si el JUGADOR asciende por encima de la altitud máxima indicada en el briefing para este sector, FILO dice una de las siguientes frases...
+
+                                FILO
+                Vamos demasiado altos, estos SAM podrían detectarnos.
+
+                Tenemos que ir más bajo, somos un blanco fácil aquí arriba.
+
+                Desciende, estamos dentro de su cobertura de radar.
+
+                A menos que quieras saludar a un SAM en persona, yo iría más bajo.
+
+                No digo que vayamos a morir... pero descender mejoraría nuestras probabilidades.
+
+Si el JUGADOR vuelve por debajo de una altitud segura, FILO dice una de las siguientes frases...
+
+                                FILO
+                Así está mejor, estamos por debajo de su radar.
+
+                Mucho mejor, así nos mantenemos fuera de sus pantallas.
+
+                Bien, volvemos al terreno, más difícil de rastrear.
+
+                Sí, esta altitud me gusta mucho más.
+
+                Esa es la idea, mucho mejor para nuestra esperanza de vida.
+
+Cuando el jugador salga de la zona cobertura de SAMs...
+
+                                FILO
+                Filo (Copiloto): Creo que estamos a salvo de esos SAMs.
+
+
+
+5. ZONA DE BÚSQUEDA DE RESCATE - SOBRE UN VALLE AMPLIO
+
+                                FILO
+                Filo (Copiloto): Estamos en la zona de búsqueda. Espero que nuestros chicos estén bien.
+
+                                INSTRUCCIONES
+                Sintonice ÁNGEL y pulse BARRA ESPACIADORA para establecer contacto
+
+El JUGADOR intenta contactar con ÁNGEL por radio FM
+
+                                JUGADOR
+                Jugador: ÁNGEL, aquí HALCÓN. ¿Me copia? Entramos para extracción, confirme si me recibe.
+
+Estática. Nada.
+
+                Jugador: ÁNGEL, HALCÓN. Confirme su situación, cambio.
+
+Si ÁNGEL no está sintonizado...
+
+                                INSTRUCCIONES
+                (!) Comunicaciones incorrectas
+
+Si ÁNGEL está sintonizado...
+
+                                ÁNGEL
+                Ángel: HALCÓN, aquí ÁNGEL, ¡Nos alegra mucho oírle! ¡Estamos bajo fuego enemigo! Necesitaremos cobertura antes de la extracción.
+
+                                JUGADOR
+                Jugador: ÁNGEL, HALCÓN, aguante, marque su posición actual, nos acercamos y procedemos con la extracción.
+
+                                ÁNGEL
+                Ángel: ¡Recibido! Marcando el punto de extracción con fumígenos verdes. ¡Por favor, dese prisa! ¡No sé cuánto más podremos aguantar aquí!
+
+                                INSTRUCCIONES
+                Pulse BARRA ESPACIADORA cuando vea el humo verde
+
+El JUGADOR ve el humo verde
+
+                                JUGADOR
+                Jugador: ÁNGEL, vemos el humo verde. En acercamiento, prepare la extracción.
+
+                                ÁNGEL
+                Ángel: Recibido, ÁNGEL preparando la extracción
+
+                                FILO
+                Filo (Copiloto): CENTINELA, HALCÓN, contacto visual con ÁNGEL, zona de aterrizaje comprometida, iniciando extracción de emergencia.
+
+MARTILLO abandona la formación de escolta para cubrir la zona de aterrizaje.
+
+                                MARTILLO
+                Martillo: HALCÓN, MARTILLO, nos adelantamos para cubrir la zona de aterrizaje.
+
+
+
+6. ZONA DE EXTRACCIÓN - ATERRIZAJE EN UN CLARO DE UN BOSQUE
+
+HALCÓN ha aterrizado en un claro de un bosque en las afueras de un pequeño pueblo. La zona de aterrizaje está bajo 
+intenso fuego enemigo.
+MARTILLO proporciona cobertura aérea a ÁNGEL. ÁNGEL se repliega a la zona de aterrizaje y embarca por fases. El IAV
+herido es subido primero a bordo por dos compañeros.
+
+                                FILO
+                Filo (Copiloto): ¡Paquete recuperado! Tenemos a Nomad. Podemos salir de aquí o extraer al resto de nuestros muchachos. ¡Tú decides!
+
+Si todos los miembros de ÁNGEL embarcan...
+
+                                FILO
+                Filo (Copiloto): ¡Todas las tropas a bordo! ¡Despega y salgamos de aquí echando leches!
+
+

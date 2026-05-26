@@ -1,0 +1,215 @@
+1. FARP BRAVO - MORNING - LIGHT FOG
+
+The PLAYER sits in the pilot seat of a CH-47 Chinook, parked on a FARP pad with its engines shut down. 
+In the copilot seat, RAZOR, an experienced aviator and close friend of the PLAYER, does the initial checks.
+On the adjacent pad, HAMMER, an AH-64D Apache that will escort the PLAYER on this mission, begins engine start.
+
+SUPER:
+
+(Squadron logo)
+7 APRIL 2016
+09:30 LOCAL TIME
+N 42 47' 36" E 42 42' 48"
+
+                                INSTRUCTIONS
+                Commence engine start.
+                Mission details are available on your kneeboard.
+
+                When ready, press SPACEBAR to contact HAMMER.
+
+Once the player has started the helicopter and is ready for takeoff...
+
+If HAMMER is not tuned...
+
+                                INSTRUCTIONS
+                (!) No proper communications
+
+If HAMMER is tuned...
+
+                                PLAYER (into VHF radio)
+                Player: HAMMER, HAWK, radio check.
+
+                                HAMMER
+                Hammer: HAWK, HAMMER, loud and clear.
+
+                                INSTRUCTIONS:
+                Switch to OVERLORD on UHF and press SPACEBAR to request takeoff clearance.
+
+If OVERLORD is not tuned...
+
+                                INSTRUCTIONS:
+                (!) No proper communications
+
+If OVERLORD is tuned...
+
+                                PLAYER (into UHF radio)
+                Player: OVERLORD, HAWK, ready to take off.
+
+                                OVERLORD
+                Overlord: HAWK, this is OVERLORD, you are cleared for takeoff. Rejoin with HAMMER and continue your route as briefied.
+
+                Overlord: Our boys need help, so move fast and stay sharp, that sector is dangerous. Good luck.
+
+The PLAYER takes off from the FARP.
+
+                                PLAYER
+                Player: OVERLORD, HAWK lifting now.
+
+                                HAMMER
+                Hammer: HAWK, this is HAMMER, visual, moving to escort position.
+
+
+
+2. ON ROUTE - FLYING LOW BETWEEN MOUNTAINS
+
+If PLAYER moves away from HAMMER...
+
+                                HAMMER
+                Hammer: HAWK, HAMMER, you are too far from us! Stay in range.
+
+If PLAYER approaches HAMMER again...
+
+                                HAMMER
+                Hammer: HAWK, HAMMER continuing the route.
+
+The PLAYER approaches enemy airspace. In the distance, a column of smoke marks where FURY has struck the first enemy
+SAM site.
+
+                                INSTRUCTIONS
+                Tune FURY and press SPACEBAR to establish contact
+
+                                PLAYER
+                Player: FURY, HAWK. Ingressing enemy airspace. Report status.
+
+If FURY is not tuned...
+
+                                INSTRUCTIONS:
+                (!) No proper communications
+
+If FURY is tuned...
+
+                                FURY
+                Fury: HAWK, FURY, first SAM site suppressed. Corridor is open, proceed with caution, possible remaining threats.
+
+                                PLAYER
+                Player: Roger that FURY, pushing as planned.
+
+
+
+3. ENTERING ENEMY AIRSPACE - FLYING OVER THE CREST OF THE MOUNTAIN 
+
+The remnants of the SAM complex lie below the PLAYER. HAMMER presses in first and engages scattered infantry.
+FURY passes close alongside the PLAYER heading directly to the foot of the next mountain.
+
+                                FURY
+                Fury: HAWK, FURY, engaging SA-8, north of your position.
+
+FURY strikes another nearby SAM site, clearing the immediate threat. Then, FURY breaks away and climbs into the clouds.
+
+
+
+4. SAM BELT - FLYING LOW THROUGH THE VALLEY
+
+The PLAYER and HAMMER push deeper into the SAM belt, staying low through the valley to avoid detection by additional
+SAM sites.
+
+If the PLAYER climbs above the maximum briefed altitude for this sector, RAZOR says one of the following lines...
+
+                                RAZOR
+                We are too high, these SAMs could detect us.
+
+                We need to get lower, we're an easy target up here.
+
+                Drop altitude, we're inside their radar coverage.
+
+                Unless you're trying to meet a SAM personally, I'd go lower.
+
+                Not saying we're about to die... but descending would improve our odds.
+
+If the PLAYER return below a secure altitude, RAZOR says one of the following lines...
+
+                                RAZOR
+                That's better, we're below their radar now.
+
+                Much better, this keeps us off their scopes.
+
+                Good, we're back in the terrain, harder to track.
+
+                Yeah, I like this altitude a lot more.
+
+                That's the idea, much better for our life expectancy.
+
+When the PLAYER is ouside the SAMs coverage area...
+
+                                RAZOR
+                Razor (Copilot): I think we are safe from those SAMs.
+
+
+
+5. RESCUE SEARCH ZONE - OVER A WIDE VALLEY
+
+                                RAZOR
+                Razor (Copilot): We're in the search zone. Hope our guys are still okay.
+
+                                INSTRUCTIONS
+                Tune ANGEL and press SPACEBAR to establish contact
+
+PLAYER tries to contact ANGEL using the FM radio
+
+                                PLAYER
+                Player: ANGEL, this is HAWK. Do you copy? We are inbound for extraction, acknowledge if you read.
+
+Static, Nothing.
+
+                Player: ANGEL, HAWK. Confirm your status, over.
+
+If ANGEL is not tuned...
+
+                                INSTRUCTIONS
+                (!) No proper communications
+
+If ANGEL is tuned...
+
+                                ANGEL
+                Angel: HAWK, this is ANGEL, we are very happy to hear you! We are under fire! We'll need some cover before extraction!
+
+                                PLAYER
+                Player: ANGEL, HAWK, hold on, mark your current position, we'll approach and proceed for extraction.
+
+                                ANGEL
+                Angel: Roger! Marking the extraction point with green smoke. Please, hurry up! I don't know how much longer we can hold out here!
+
+                                INSTRUCTIONS
+                Press SPACEBAR when you see the green smoke
+
+The PLAYER sees the green smoke
+
+                                PLAYER
+                Player: ANGEL, We see the green smoke. Approaching, prepare for extraction.
+
+                                ANGEL
+                Angel: Copy, ANGEL preparing for extraction
+
+                                RAZOR
+                Razor (Copilot): OVERLORD, HAWK, visual on ANGEL, LZ compromised, commencing emergency extraction.
+
+HAMMER leaves the escort formation to cover the LZ.
+
+                                HAMMER
+                Hammer: HAWK, HAMMER, taking lead, covering the LZ.
+
+
+
+6. EXTRACTION ZONE - LANDED IN A FOREST CLEARING
+
+HAWK has landed in a forest clearing on the outskirts of a small town. The LZ is under heavy enemy fire. 
+HAMMER provides air cover for ANGEL. ANGEL withdraws to the LZ and embarks in stages. The wounded HVI is carried
+aboard first by two teammates.
+
+                                RAZOR
+                Razor (copilot): Package retrieved! We've got Nomad. We can get out of here or extract the rest of our boys. You decide!
+
+If all members of ANGEL embark...
+
+                                RAZOR
+                Razor (copilot): All troops embarked! Take off and get the hell out of here!!
